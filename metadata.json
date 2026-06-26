@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "A clean, modern dashboard providing local and global weather insights, interactive charts, and intelligent outdoor planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
